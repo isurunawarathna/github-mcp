@@ -1,0 +1,20 @@
+[project]
+name = "github-langchain-mcp-agent"
+version = "0.1.0"
+description = "A simple terminal LangChain agent connected to GitHub's remote MCP server"
+requires-python = ">=3.11"
+dependencies = [
+  "langchain>=1.0.0",
+  "langchain-openai>=1.0.0",
+  "langgraph>=1.0.0",
+  "langchain-mcp-adapters>=0.1.0",
+  "python-dotenv>=1.0.1",
+  "streamlit>=1.40",
+]
+
+[project.scripts]
+github-agent = "src.main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
